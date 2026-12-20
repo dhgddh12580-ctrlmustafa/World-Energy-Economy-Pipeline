@@ -1,0 +1,70 @@
+{
+  "owid": {
+    "rows_before": 19494,
+    "rows_valid": 17480,
+    "rows_quarantined": 2014,
+    "rules": {
+      "OWID_R01_ISO_NOT_NULL": {
+        "reason": "iso_code is NULL (regional/world aggregate, not a country)",
+        "failed_rows": 2014
+      },
+      "OWID_R02_YEAR_NOT_NULL": {
+        "reason": "year is NULL",
+        "failed_rows": 0
+      },
+      "OWID_R03_ISO_FORMAT": {
+        "reason": "iso_code is not 3 capital letters",
+        "failed_rows": 0
+      },
+      "OWID_R04_YEAR_RANGE": {
+        "reason": "year outside 1700-2026",
+        "failed_rows": 0
+      },
+      "OWID_R05_UNIQUE_KEY": {
+        "reason": "duplicate (iso_code, year) key",
+        "failed_rows": 0
+      },
+      "OWID_R06_NON_NEGATIVE": {
+        "reason": "negative population/energy/electricity value",
+        "failed_rows": 0
+      },
+      "OWID_R07_SHARE_0_100": {
+        "reason": "energy share outside 0-100 %",
+        "failed_rows": 0
+      }
+    }
+  },
+  "world_bank": {
+    "rows_before": 12236,
+    "rows_valid": 9476,
+    "rows_quarantined": 2760,
+    "rules": {
+      "WB_R01_ISO_NOT_NULL": {
+        "reason": "countryiso3code is empty (World Bank income-group aggregate)",
+        "failed_rows": 230
+      },
+      "WB_R02_ISO_FORMAT": {
+        "reason": "iso3 is not 3 capital letters",
+        "failed_rows": 0
+      },
+      "WB_R03_YEAR_RANGE": {
+        "reason": "year outside 1960-2026",
+        "failed_rows": 0
+      },
+      "WB_R04_UNIQUE_KEY": {
+        "reason": "duplicate (iso3, year) key",
+        "failed_rows": 0
+      },
+      "WB_R05_GDP_POSITIVE": {
+        "reason": "GDP per capita <= 0",
+        "failed_rows": 0
+      },
+      "WB_R06_REFERENTIAL": {
+        "reason": "iso3 has no matching country in the valid energy dataset (WB regional aggregate or country absent from OWID)",
+        "failed_rows": 2530
+      }
+    },
+    "valid_rows_with_null_gdp": 741
+  },
+  "quarantine_rows_total": 4774
+}

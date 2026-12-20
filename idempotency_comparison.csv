@@ -1,0 +1,10 @@
+,run 1 (initial load),run 2 (same data)
+fact rows,17480,17480
+dim_country,220,220
+dim_year,326,326
+quarantine rows,4774,4774
+rows inserted,17480,0
+rows updated,0,0
+rows skipped (unchanged),0,17480
+watermark,2025,2025
+fact checksum (md5),248a98138110e609fa04a72649806467,248a98138110e609fa04a72649806467

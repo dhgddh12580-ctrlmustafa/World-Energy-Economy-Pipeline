@@ -1,0 +1,226 @@
+{
+  "run_id": "20261220_064606_437114",
+  "status": "SUCCESS",
+  "schema": "dw",
+  "tasks": [
+    {
+      "task": "extract",
+      "status": "SUCCESS",
+      "duration_s": 0.026,
+      "detail": "{\"owid_energy\": \"owid_energy.csv\", \"world_bank_gdp\": \"world_bank_gdp.json\"}"
+    },
+    {
+      "task": "load_bronze",
+      "status": "SUCCESS",
+      "duration_s": 0.283,
+      "detail": "{\"owid_energy\": 19494, \"world_bank_gdp\": 12236}"
+    },
+    {
+      "task": "clean_silver",
+      "status": "SUCCESS",
+      "duration_s": 0.295,
+      "detail": "{\"owid_rows\": 19494, \"wb_rows\": 12236}"
+    },
+    {
+      "task": "quality_checks",
+      "status": "SUCCESS",
+      "duration_s": 0.136,
+      "detail": "{\"owid_valid\": 17480, \"wb_valid\": 9476, \"quarantined\": 4774}"
+    },
+    {
+      "task": "transform_join",
+      "status": "SUCCESS",
+      "duration_s": 0.031,
+      "detail": "{\"rows\": 17480, \"rows_with_gdp\": 8597, \"countries\": 220, \"year_min\": 1700, \"year_max\": 2025}"
+    },
+    {
+      "task": "build_gold",
+      "status": "SUCCESS",
+      "duration_s": 0.04,
+      "detail": "{\"gold_country_year\": 17480, \"gold_decade_summary\": 33, \"gold_country_latest\": 218}"
+    },
+    {
+      "task": "init_warehouse",
+      "status": "SUCCESS",
+      "duration_s": 0.067,
+      "detail": "{\"schema\": \"dw\", \"quarantine_loaded\": 4774}"
+    },
+    {
+      "task": "load_dimensions",
+      "status": "SUCCESS",
+      "duration_s": 0.348,
+      "detail": "{\"watermark_before\": null, \"source_rows\": 17480, \"new_rows\": 17480, \"changed_rows\": 0, \"unchanged_skipped\": 0, \"rows_above_watermark\": 17480, \"dim_country_rows\": 220, \"dim_year_rows\": 326, \"staged_rows\": 17480}"
+    },
+    {
+      "task": "load_fact",
+      "status": "SUCCESS",
+      "duration_s": 0.197,
+      "detail": "{\"fact_before\": 0, \"fact_after\": 17480, \"rows_inserted\": 17480, \"rows_inserted_or_updated\": 17480, \"rows_updated\": 0}"
+    },
+    {
+      "task": "verify_warehouse",
+      "status": "SUCCESS",
+      "duration_s": 0.027,
+      "detail": "{\"fact_rows\": 17480, \"dim_country_rows\": 220, \"dim_year_rows\": 326, \"quarantine_rows\": 4774, \"orphan_country_fk\": 0, \"orphan_year_fk\": 0, \"duplicate_grain_keys\": 0, \"fact_rows_with_gdp\": 8597, \"fact_checksum\": \"248a98138110e609fa04a72649806467\", \"min_rows_requirement_met\": true, \"referential_integrity_ok\": true}"
+    },
+    {
+      "task": "report",
+      "status": "SUCCESS",
+      "duration_s": 0.0,
+      "detail": "{\"summary_file\": \"results/last_run.json\"}"
+    }
+  ],
+  "bronze": {
+    "owid_energy": {
+      "source_url": "https://catalog.ourworldindata.org/energy/owid_energy.csv",
+      "license": "CC BY 4.0 (Our World in Data / Energy Institute, Ember, EIA)",
+      "format": "CSV",
+      "bronze_file": "data/raw/owid_energy.csv",
+      "extracted_at_utc": "2026-12-20T06:46:06+00:00",
+      "source_rows": 19494,
+      "source_columns": 130,
+      "bytes": 9081888,
+      "sha256": "9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de"
+    },
+    "world_bank_gdp": {
+      "source_url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&per_page=20000&date=1980:2025",
+      "license": "CC BY 4.0 (World Bank Open Data, indicator NY.GDP.PCAP.CD)",
+      "format": "JSON",
+      "bronze_file": "data/raw/world_bank_gdp.json",
+      "extracted_at_utc": "2026-12-20T06:46:06+00:00",
+      "source_rows": 12236,
+      "source_columns": 8,
+      "bytes": 2723774,
+      "sha256": "3b74aaffb07e6f944943e872f0994eb4b53ab29688637ac55e8e85993044279e"
+    }
+  },
+  "quality": {
+    "owid": {
+      "rows_before": 19494,
+      "rows_valid": 17480,
+      "rows_quarantined": 2014,
+      "rules": {
+        "OWID_R01_ISO_NOT_NULL": {
+          "reason": "iso_code is NULL (regional/world aggregate, not a country)",
+          "failed_rows": 2014
+        },
+        "OWID_R02_YEAR_NOT_NULL": {
+          "reason": "year is NULL",
+          "failed_rows": 0
+        },
+        "OWID_R03_ISO_FORMAT": {
+          "reason": "iso_code is not 3 capital letters",
+          "failed_rows": 0
+        },
+        "OWID_R04_YEAR_RANGE": {
+          "reason": "year outside 1700-2026",
+          "failed_rows": 0
+        },
+        "OWID_R05_UNIQUE_KEY": {
+          "reason": "duplicate (iso_code, year) key",
+          "failed_rows": 0
+        },
+        "OWID_R06_NON_NEGATIVE": {
+          "reason": "negative population/energy/electricity value",
+          "failed_rows": 0
+        },
+        "OWID_R07_SHARE_0_100": {
+          "reason": "energy share outside 0-100 %",
+          "failed_rows": 0
+        }
+      }
+    },
+    "world_bank": {
+      "rows_before": 12236,
+      "rows_valid": 9476,
+      "rows_quarantined": 2760,
+      "rules": {
+        "WB_R01_ISO_NOT_NULL": {
+          "reason": "countryiso3code is empty (World Bank income-group aggregate)",
+          "failed_rows": 230
+        },
+        "WB_R02_ISO_FORMAT": {
+          "reason": "iso3 is not 3 capital letters",
+          "failed_rows": 0
+        },
+        "WB_R03_YEAR_RANGE": {
+          "reason": "year outside 1960-2026",
+          "failed_rows": 0
+        },
+        "WB_R04_UNIQUE_KEY": {
+          "reason": "duplicate (iso3, year) key",
+          "failed_rows": 0
+        },
+        "WB_R05_GDP_POSITIVE": {
+          "reason": "GDP per capita <= 0",
+          "failed_rows": 0
+        },
+        "WB_R06_REFERENTIAL": {
+          "reason": "iso3 has no matching country in the valid energy dataset (WB regional aggregate or country absent from OWID)",
+          "failed_rows": 2530
+        }
+      },
+      "valid_rows_with_null_gdp": 741
+    },
+    "quarantine_rows_total": 4774
+  },
+  "join": {
+    "rows": 17480,
+    "rows_with_gdp": 8597,
+    "countries": 220,
+    "year_min": 1700,
+    "year_max": 2025
+  },
+  "gold": {
+    "gold_country_year": 17480,
+    "gold_decade_summary": 33,
+    "gold_country_latest": 218
+  },
+  "delta": {
+    "watermark_before": null,
+    "source_rows": 17480,
+    "new_rows": 17480,
+    "changed_rows": 0,
+    "unchanged_skipped": 0,
+    "rows_above_watermark": 17480
+  },
+  "dimensions": {
+    "dim_country_rows": 220,
+    "dim_year_rows": 326,
+    "staged_rows": 17480
+  },
+  "fact_load": {
+    "fact_before": 0,
+    "fact_after": 17480,
+    "rows_inserted": 17480,
+    "rows_inserted_or_updated": 17480,
+    "rows_updated": 0
+  },
+  "verify": {
+    "fact_rows": 17480,
+    "dim_country_rows": 220,
+    "dim_year_rows": 326,
+    "quarantine_rows": 4774,
+    "orphan_country_fk": 0,
+    "orphan_year_fk": 0,
+    "duplicate_grain_keys": 0,
+    "fact_rows_with_gdp": 8597,
+    "fact_checksum": "248a98138110e609fa04a72649806467",
+    "min_rows_requirement_met": true,
+    "referential_integrity_ok": true
+  },
+  "cleaning": {
+    "owid": {
+      "rows_in": 19494,
+      "rows_out": 19494,
+      "exact_duplicates": 0
+    },
+    "wb": {
+      "rows_in": 12236,
+      "rows_out": 12236,
+      "exact_duplicates": 0,
+      "null_gdp_rows": 958
+    }
+  },
+  "log_file": "pipeline_20261220_064606_437114.log"
+}

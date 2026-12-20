@@ -1,0 +1,11 @@
+rank,country_name,year,total_energy_twh,pct_of_all_countries,kwh_per_person
+1,China,2024,44106.5,26.9,31076.0
+2,United States,2024,25567.9,15.6,74018.0
+3,India,2024,10783.0,6.6,7432.0
+4,Russia,2024,8716.7,5.3,60190.0
+5,Japan,2024,4613.2,2.8,37278.0
+6,Iran,2024,3666.9,2.2,40046.0
+7,South Korea,2024,3660.2,2.2,70773.0
+8,Canada,2024,3299.9,2.0,83032.0
+9,Saudi Arabia,2024,3279.7,2.0,96567.0
+10,Brazil,2024,3048.2,1.9,14378.0

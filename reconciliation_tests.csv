@@ -1,0 +1,12 @@
+check,result
+OWID: valid + quarantined = cleaned rows,PASS
+World Bank: valid + quarantined = cleaned rows,PASS
+Cleaned rows = Bronze source rows (nothing silently dropped),PASS
+Silver joined rows = valid OWID rows,PASS
+Warehouse fact rows = Silver joined rows,PASS
+Warehouse dim_country = distinct valid OWID ISO codes,PASS
+Quarantine file rows = quarantine table rows,PASS
+Every quarantine row has a reason,PASS
+No quarantined OWID aggregate (no ISO) reached the fact table,PASS
+"Fact rows >= 10,000",PASS
+Referential integrity (no orphan keys) and no duplicate grain keys,PASS

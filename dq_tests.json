@@ -1,0 +1,147 @@
+{
+  "rule_unit_tests": [
+    {
+      "rule_id": "OWID_R01_ISO_NOT_NULL",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "rule_id": "OWID_R02_YEAR_NOT_NULL",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "rule_id": "OWID_R03_ISO_FORMAT",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "rule_id": "OWID_R04_YEAR_RANGE",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "rule_id": "OWID_R05_UNIQUE_KEY",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "rule_id": "OWID_R06_NON_NEGATIVE",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "rule_id": "OWID_R07_SHARE_0_100",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "rule_id": "WB_R01_ISO_NOT_NULL",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "rule_id": "WB_R02_ISO_FORMAT",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "rule_id": "WB_R03_YEAR_RANGE",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "rule_id": "WB_R04_UNIQUE_KEY",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "rule_id": "WB_R05_GDP_POSITIVE",
+      "expected": 1,
+      "actual": 1,
+      "result": "PASS"
+    },
+    {
+      "rule_id": "WB_R06_REFERENTIAL",
+      "expected": 2,
+      "actual": 2,
+      "result": "PASS"
+    },
+    {
+      "rule_id": "OWID valid rows",
+      "expected": 3,
+      "actual": 3,
+      "result": "PASS"
+    },
+    {
+      "rule_id": "WB valid rows",
+      "expected": 2,
+      "actual": 2,
+      "result": "PASS"
+    },
+    {
+      "rule_id": "quarantine reason recorded for every failure",
+      "expected": 14,
+      "actual": 14,
+      "result": "PASS"
+    }
+  ],
+  "reconciliation": [
+    {
+      "check": "OWID: valid + quarantined = cleaned rows",
+      "result": "PASS"
+    },
+    {
+      "check": "World Bank: valid + quarantined = cleaned rows",
+      "result": "PASS"
+    },
+    {
+      "check": "Cleaned rows = Bronze source rows (nothing silently dropped)",
+      "result": "PASS"
+    },
+    {
+      "check": "Silver joined rows = valid OWID rows",
+      "result": "PASS"
+    },
+    {
+      "check": "Warehouse fact rows = Silver joined rows",
+      "result": "PASS"
+    },
+    {
+      "check": "Warehouse dim_country = distinct valid OWID ISO codes",
+      "result": "PASS"
+    },
+    {
+      "check": "Quarantine file rows = quarantine table rows",
+      "result": "PASS"
+    },
+    {
+      "check": "Every quarantine row has a reason",
+      "result": "PASS"
+    },
+    {
+      "check": "No quarantined OWID aggregate (no ISO) reached the fact table",
+      "result": "PASS"
+    },
+    {
+      "check": "Fact rows >= 10,000",
+      "result": "PASS"
+    },
+    {
+      "check": "Referential integrity (no orphan keys) and no duplicate grain keys",
+      "result": "PASS"
+    }
+  ],
+  "all_passed": true
+}

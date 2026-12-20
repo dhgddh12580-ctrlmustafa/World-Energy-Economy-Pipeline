@@ -1,0 +1,64 @@
+{
+  "generated_utc": "2026-12-20T06:46:21+00:00",
+  "environment": {
+    "colab": false,
+    "python": "3.12.3",
+    "os": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39"
+  },
+  "main_run_id": "20261220_064606_437114",
+  "main_run_status": "SUCCESS",
+  "task_durations_s": {
+    "extract": 0.026,
+    "load_bronze": 0.283,
+    "clean_silver": 0.295,
+    "quality_checks": 0.136,
+    "transform_join": 0.031,
+    "build_gold": 0.04,
+    "init_warehouse": 0.067,
+    "load_dimensions": 0.348,
+    "load_fact": 0.197,
+    "verify_warehouse": 0.027,
+    "report": 0.0
+  },
+  "row_counts": {
+    "Source file  - OWID energy (CSV)": 19494,
+    "Source file  - World Bank GDP (JSON records)": 12236,
+    "Bronze       - OWID raw copy": 19494,
+    "Bronze       - World Bank raw copy": 12236,
+    "Silver clean - OWID (Parquet)": 19494,
+    "Silver clean - World Bank (Parquet)": 12236,
+    "Quality gate - OWID valid": 17480,
+    "Quality gate - OWID quarantined": 2014,
+    "Quality gate - World Bank valid": 9476,
+    "Quality gate - World Bank quarantined": 2760,
+    "Silver joined fact-ready table": 17480,
+    "of which rows with GDP (= inner-join size)": 8597,
+    "Gold - gold_country_year": 17480,
+    "Gold - gold_decade_summary": 33,
+    "Gold - gold_country_latest": 218,
+    "PostgreSQL - dim_country": 220,
+    "PostgreSQL - dim_year": 326,
+    "PostgreSQL - fact_energy_gdp": 17480,
+    "PostgreSQL - quarantine_records": 4774
+  },
+  "warehouse_verification": {
+    "fact_rows": 17480,
+    "dim_country_rows": 220,
+    "dim_year_rows": 326,
+    "quarantine_rows": 4774,
+    "orphan_country_fk": 0,
+    "orphan_year_fk": 0,
+    "duplicate_grain_keys": 0,
+    "fact_rows_with_gdp": 8597,
+    "fact_checksum": "248a98138110e609fa04a72649806467",
+    "min_rows_requirement_met": true,
+    "referential_integrity_ok": true
+  },
+  "tests": {
+    "idempotency": true,
+    "incremental": true,
+    "change_detection": true,
+    "transaction_rollback": true,
+    "data_quality": true
+  }
+}

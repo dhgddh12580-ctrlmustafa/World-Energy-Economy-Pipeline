@@ -1,0 +1,36 @@
+{
+  "run1": {
+    "fact_rows": 17480,
+    "dim_country": 220,
+    "dim_year": 326,
+    "quarantine": 4774,
+    "checksum": "248a98138110e609fa04a72649806467",
+    "inserted": 17480,
+    "watermark": 2025
+  },
+  "run2": {
+    "fact_rows": 17480,
+    "dim_country": 220,
+    "dim_year": 326,
+    "quarantine": 4774,
+    "checksum": "248a98138110e609fa04a72649806467",
+    "inserted": 0,
+    "updated": 0,
+    "unchanged_skipped": 17480,
+    "watermark": 2025
+  },
+  "duplicate_keys": 0,
+  "passed": true,
+  "rollback_test": {
+    "error_raised": "CheckViolation",
+    "after_failed_load": {
+      "fact_rows": 0,
+      "dim_country_rows": 0,
+      "dim_year_rows": 0
+    },
+    "watermark_after_failed_load": 2025,
+    "rerun_fact_rows": 17480,
+    "expected_fact_rows": 17480,
+    "passed": true
+  }
+}

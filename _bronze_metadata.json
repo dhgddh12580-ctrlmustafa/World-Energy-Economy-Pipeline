@@ -1,0 +1,24 @@
+{
+  "owid_energy": {
+    "source_url": "https://catalog.ourworldindata.org/energy/owid_energy.csv",
+    "license": "CC BY 4.0 (Our World in Data / Energy Institute, Ember, EIA)",
+    "format": "CSV",
+    "bronze_file": "data/raw/owid_energy.csv",
+    "extracted_at_utc": "2026-12-20T06:46:15+00:00",
+    "source_rows": 19494,
+    "source_columns": 130,
+    "bytes": 9081888,
+    "sha256": "9d8efc4a9b1cc2ffdfa7f7f6f1e171b2922e0be2d97c0edf2982e874357ed6de"
+  },
+  "world_bank_gdp": {
+    "source_url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&per_page=20000&date=1980:2025",
+    "license": "CC BY 4.0 (World Bank Open Data, indicator NY.GDP.PCAP.CD)",
+    "format": "JSON",
+    "bronze_file": "data/raw/world_bank_gdp.json",
+    "extracted_at_utc": "2026-12-20T06:46:15+00:00",
+    "source_rows": 12236,
+    "source_columns": 8,
+    "bytes": 2723774,
+    "sha256": "3b74aaffb07e6f944943e872f0994eb4b53ab29688637ac55e8e85993044279e"
+  }
+}

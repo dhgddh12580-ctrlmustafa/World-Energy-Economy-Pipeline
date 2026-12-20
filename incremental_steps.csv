@@ -1,0 +1,5 @@
+step,watermark_before,watermark_after,source_rows,new_rows,changed_rows,skipped_unchanged,rows_inserted,rows_updated,fact_rows_after,duplicate_keys
+1. load only year <= 2022,,2022,16914,16914,0,0,16914,0,16914,0
+2. load full file (new years arrive),2022.0,2025,17480,566,0,16914,566,0,17480,0
+"3. run again, nothing new",2025.0,2025,17480,0,0,17480,0,0,17480,0
+4. SIMULATED revision of 3 Egypt rows,2025.0,2025,17480,0,3,17477,0,3,17480,0

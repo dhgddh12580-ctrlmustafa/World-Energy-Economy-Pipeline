@@ -1,0 +1,13 @@
+2026-12-20 06:46:15,205 | INFO | === Pipeline run 20261220_064615_205385 started (schema=dw) ===
+2026-12-20 06:46:15,233 | INFO | TASK extract          SUCCESS   0.028s  {"owid_energy": "owid_energy.csv", "world_bank_gdp": "world_bank_gdp.json"}
+2026-12-20 06:46:15,536 | INFO | TASK load_bronze      SUCCESS   0.302s  {"owid_energy": 19494, "world_bank_gdp": 12236}
+2026-12-20 06:46:15,850 | INFO | TASK clean_silver     SUCCESS   0.314s  {"owid_rows": 19494, "wb_rows": 12236}
+2026-12-20 06:46:15,991 | INFO | TASK quality_checks   SUCCESS   0.141s  {"owid_valid": 17480, "wb_valid": 9476, "quarantined": 4774}
+2026-12-20 06:46:16,022 | INFO | TASK transform_join   SUCCESS   0.031s  {"rows": 17480, "rows_with_gdp": 8597, "countries": 220, "year_min": 1700, "year_max": 2025}
+2026-12-20 06:46:16,059 | INFO | TASK build_gold       SUCCESS   0.036s  {"gold_country_year": 17480, "gold_decade_summary": 33, "gold_country_latest": 218}
+2026-12-20 06:46:16,142 | INFO | TASK init_warehouse   SUCCESS   0.083s  {"schema": "dw", "quarantine_loaded": 4774}
+2026-12-20 06:46:16,185 | INFO | TASK load_dimensions  SUCCESS   0.042s  {"watermark_before": 2025, "source_rows": 17480, "new_rows": 0, "changed_rows": 0, "unchanged_skipped": 17480, "rows_above_watermark": 0, "dim_country_rows": 220, "dim_year_rows": 326, "staged_rows": 0}
+2026-12-20 06:46:16,189 | INFO | TASK load_fact        SUCCESS   0.005s  {"fact_before": 17480, "fact_after": 17480, "rows_inserted": 0, "rows_inserted_or_updated": 0, "rows_updated": 0}
+2026-12-20 06:46:16,218 | INFO | TASK verify_warehouse SUCCESS   0.028s  {"fact_rows": 17480, "dim_country_rows": 220, "dim_year_rows": 326, "quarantine_rows": 4774, "orphan_country_fk": 0, "orphan_year_fk": 0, "duplicate_grain_keys": 0, "fact_rows_with_gdp": 8597, "fact_checksum": "248a98138110e609fa04a72649806467", "min_rows_requirement_met": true, "referential_integrity_ok": true}
+2026-12-20 06:46:16,218 | INFO | TASK report           SUCCESS   0.000s  {"summary_file": "results/last_run.json"}
+2026-12-20 06:46:16,223 | INFO | === Pipeline run 20261220_064615_205385 finished: SUCCESS ===

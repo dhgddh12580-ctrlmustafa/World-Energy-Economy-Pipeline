@@ -1,0 +1,5 @@
+gdp_quartile,countries,min_gdp_pc,max_gdp_pc,avg_renewables_pct,median_renewables_pct
+1,20,1541.0,6910.0,6.5,3.8
+2,20,7354.0,20737.0,8.6,6.4
+3,19,20897.0,49142.0,9.1,7.1
+4,19,50352.0,123720.0,17.7,10.7

@@ -1,0 +1,526 @@
+{
+ "Q1_top_energy_consumers": [
+  {
+   "rank": 1,
+   "country_name": "China",
+   "year": 2024,
+   "total_energy_twh": 44106.5,
+   "pct_of_all_countries": 26.9,
+   "kwh_per_person": 31076.0
+  },
+  {
+   "rank": 2,
+   "country_name": "United States",
+   "year": 2024,
+   "total_energy_twh": 25567.9,
+   "pct_of_all_countries": 15.6,
+   "kwh_per_person": 74018.0
+  },
+  {
+   "rank": 3,
+   "country_name": "India",
+   "year": 2024,
+   "total_energy_twh": 10783.0,
+   "pct_of_all_countries": 6.6,
+   "kwh_per_person": 7432.0
+  },
+  {
+   "rank": 4,
+   "country_name": "Russia",
+   "year": 2024,
+   "total_energy_twh": 8716.7,
+   "pct_of_all_countries": 5.3,
+   "kwh_per_person": 60190.0
+  },
+  {
+   "rank": 5,
+   "country_name": "Japan",
+   "year": 2024,
+   "total_energy_twh": 4613.2,
+   "pct_of_all_countries": 2.8,
+   "kwh_per_person": 37278.0
+  },
+  {
+   "rank": 6,
+   "country_name": "Iran",
+   "year": 2024,
+   "total_energy_twh": 3666.9,
+   "pct_of_all_countries": 2.2,
+   "kwh_per_person": 40046.0
+  },
+  {
+   "rank": 7,
+   "country_name": "South Korea",
+   "year": 2024,
+   "total_energy_twh": 3660.2,
+   "pct_of_all_countries": 2.2,
+   "kwh_per_person": 70773.0
+  },
+  {
+   "rank": 8,
+   "country_name": "Canada",
+   "year": 2024,
+   "total_energy_twh": 3299.9,
+   "pct_of_all_countries": 2.0,
+   "kwh_per_person": 83032.0
+  },
+  {
+   "rank": 9,
+   "country_name": "Saudi Arabia",
+   "year": 2024,
+   "total_energy_twh": 3279.7,
+   "pct_of_all_countries": 2.0,
+   "kwh_per_person": 96567.0
+  },
+  {
+   "rank": 10,
+   "country_name": "Brazil",
+   "year": 2024,
+   "total_energy_twh": 3048.2,
+   "pct_of_all_countries": 1.9,
+   "kwh_per_person": 14378.0
+  }
+ ],
+ "Q2_energy_trend": [
+  {
+   "year": 1980,
+   "countries_reporting": 191,
+   "total_energy_twh": 61416.0
+  },
+  {
+   "year": 1981,
+   "countries_reporting": 191,
+   "total_energy_twh": 60703.0
+  },
+  {
+   "year": 1982,
+   "countries_reporting": 191,
+   "total_energy_twh": 59896.0
+  },
+  {
+   "year": 1983,
+   "countries_reporting": 191,
+   "total_energy_twh": 60774.0
+  },
+  {
+   "year": 1984,
+   "countries_reporting": 191,
+   "total_energy_twh": 63717.0
+  },
+  {
+   "year": 1985,
+   "countries_reporting": 201,
+   "total_energy_twh": 79907.0
+  },
+  {
+   "year": 1986,
+   "countries_reporting": 202,
+   "total_energy_twh": 81739.0
+  },
+  {
+   "year": 1987,
+   "countries_reporting": 202,
+   "total_energy_twh": 84841.0
+  },
+  {
+   "year": 1988,
+   "countries_reporting": 202,
+   "total_energy_twh": 88091.0
+  },
+  {
+   "year": 1989,
+   "countries_reporting": 202,
+   "total_energy_twh": 89966.0
+  },
+  {
+   "year": 1990,
+   "countries_reporting": 206,
+   "total_energy_twh": 91211.0
+  },
+  {
+   "year": 1991,
+   "countries_reporting": 206,
+   "total_energy_twh": 91997.0
+  },
+  {
+   "year": 1992,
+   "countries_reporting": 212,
+   "total_energy_twh": 93092.0
+  },
+  {
+   "year": 1993,
+   "countries_reporting": 212,
+   "total_energy_twh": 93693.0
+  },
+  {
+   "year": 1994,
+   "countries_reporting": 213,
+   "total_energy_twh": 94992.0
+  },
+  {
+   "year": 1995,
+   "countries_reporting": 213,
+   "total_energy_twh": 96952.0
+  },
+  {
+   "year": 1996,
+   "countries_reporting": 213,
+   "total_energy_twh": 99825.0
+  },
+  {
+   "year": 1997,
+   "countries_reporting": 214,
+   "total_energy_twh": 100762.0
+  },
+  {
+   "year": 1998,
+   "countries_reporting": 214,
+   "total_energy_twh": 101302.0
+  },
+  {
+   "year": 1999,
+   "countries_reporting": 214,
+   "total_energy_twh": 103167.0
+  },
+  {
+   "year": 2000,
+   "countries_reporting": 214,
+   "total_energy_twh": 106029.0
+  },
+  {
+   "year": 2001,
+   "countries_reporting": 214,
+   "total_energy_twh": 107304.0
+  },
+  {
+   "year": 2002,
+   "countries_reporting": 214,
+   "total_energy_twh": 109750.0
+  },
+  {
+   "year": 2003,
+   "countries_reporting": 215,
+   "total_energy_twh": 113729.0
+  },
+  {
+   "year": 2004,
+   "countries_reporting": 215,
+   "total_energy_twh": 119296.0
+  },
+  {
+   "year": 2005,
+   "countries_reporting": 215,
+   "total_energy_twh": 123372.0
+  },
+  {
+   "year": 2006,
+   "countries_reporting": 217,
+   "total_energy_twh": 127165.0
+  },
+  {
+   "year": 2007,
+   "countries_reporting": 217,
+   "total_energy_twh": 131109.0
+  },
+  {
+   "year": 2008,
+   "countries_reporting": 217,
+   "total_energy_twh": 132353.0
+  },
+  {
+   "year": 2009,
+   "countries_reporting": 217,
+   "total_energy_twh": 129989.0
+  },
+  {
+   "year": 2010,
+   "countries_reporting": 217,
+   "total_energy_twh": 136321.0
+  },
+  {
+   "year": 2011,
+   "countries_reporting": 217,
+   "total_energy_twh": 139330.0
+  },
+  {
+   "year": 2012,
+   "countries_reporting": 218,
+   "total_energy_twh": 141039.0
+  },
+  {
+   "year": 2013,
+   "countries_reporting": 218,
+   "total_energy_twh": 143248.0
+  },
+  {
+   "year": 2014,
+   "countries_reporting": 218,
+   "total_energy_twh": 144513.0
+  },
+  {
+   "year": 2015,
+   "countries_reporting": 218,
+   "total_energy_twh": 145456.0
+  },
+  {
+   "year": 2016,
+   "countries_reporting": 218,
+   "total_energy_twh": 146900.0
+  },
+  {
+   "year": 2017,
+   "countries_reporting": 218,
+   "total_energy_twh": 149843.0
+  },
+  {
+   "year": 2018,
+   "countries_reporting": 218,
+   "total_energy_twh": 153628.0
+  },
+  {
+   "year": 2019,
+   "countries_reporting": 218,
+   "total_energy_twh": 154606.0
+  },
+  {
+   "year": 2020,
+   "countries_reporting": 218,
+   "total_energy_twh": 147835.0
+  },
+  {
+   "year": 2021,
+   "countries_reporting": 218,
+   "total_energy_twh": 155419.0
+  },
+  {
+   "year": 2022,
+   "countries_reporting": 218,
+   "total_energy_twh": 157792.0
+  },
+  {
+   "year": 2023,
+   "countries_reporting": 218,
+   "total_energy_twh": 160637.0
+  },
+  {
+   "year": 2024,
+   "countries_reporting": 218,
+   "total_energy_twh": 164246.0
+  }
+ ],
+ "Q3_gdp_energy_correlation": [
+  {
+   "year": 1990,
+   "countries": 177,
+   "r_log_log": 0.859,
+   "elasticity": 0.981,
+   "r_squared": 0.738
+  },
+  {
+   "year": 2000,
+   "countries": 191,
+   "r_log_log": 0.871,
+   "elasticity": 0.929,
+   "r_squared": 0.758
+  },
+  {
+   "year": 2010,
+   "countries": 199,
+   "r_log_log": 0.914,
+   "elasticity": 1.013,
+   "r_squared": 0.835
+  },
+  {
+   "year": 2022,
+   "countries": 196,
+   "r_log_log": 0.902,
+   "elasticity": 0.932,
+   "r_squared": 0.813
+  }
+ ],
+ "Q4_growth_in_both": [
+  {
+   "country_name": "Guyana",
+   "gdp_pc_2000": 932.0,
+   "gdp_pc_2022": 17913.0,
+   "gdp_growth_pct": 1822.0,
+   "kwh_pc_2000": 8932.0,
+   "kwh_pc_2022": 17358.0,
+   "energy_growth_pct": 94.0
+  },
+  {
+   "country_name": "China",
+   "gdp_pc_2000": 969.0,
+   "gdp_pc_2022": 12971.0,
+   "gdp_growth_pct": 1238.0,
+   "kwh_pc_2000": 8954.0,
+   "kwh_pc_2022": 28280.0,
+   "energy_growth_pct": 216.0
+  },
+  {
+   "country_name": "Moldova",
+   "gdp_pc_2000": 441.0,
+   "gdp_pc_2022": 5744.0,
+   "gdp_growth_pct": 1204.0,
+   "kwh_pc_2000": 7593.0,
+   "kwh_pc_2022": 12622.0,
+   "energy_growth_pct": 66.0
+  },
+  {
+   "country_name": "Azerbaijan",
+   "gdp_pc_2000": 655.0,
+   "gdp_pc_2022": 7771.0,
+   "gdp_growth_pct": 1086.0,
+   "kwh_pc_2000": 15787.0,
+   "kwh_pc_2022": 20152.0,
+   "energy_growth_pct": 28.0
+  },
+  {
+   "country_name": "Armenia",
+   "gdp_pc_2000": 593.0,
+   "gdp_pc_2022": 6572.0,
+   "gdp_growth_pct": 1007.0,
+   "kwh_pc_2000": 8588.0,
+   "kwh_pc_2022": 17194.0,
+   "energy_growth_pct": 100.0
+  },
+  {
+   "country_name": "Mongolia",
+   "gdp_pc_2000": 476.0,
+   "gdp_pc_2022": 4979.0,
+   "gdp_growth_pct": 946.0,
+   "kwh_pc_2000": 6922.0,
+   "kwh_pc_2022": 15611.0,
+   "energy_growth_pct": 126.0
+  },
+  {
+   "country_name": "Vietnam",
+   "gdp_pc_2000": 404.0,
+   "gdp_pc_2022": 4148.0,
+   "gdp_growth_pct": 927.0,
+   "kwh_pc_2000": 2407.0,
+   "kwh_pc_2022": 10617.0,
+   "energy_growth_pct": 341.0
+  },
+  {
+   "country_name": "Kazakhstan",
+   "gdp_pc_2000": 1180.0,
+   "gdp_pc_2022": 11255.0,
+   "gdp_growth_pct": 854.0,
+   "kwh_pc_2000": 22902.0,
+   "kwh_pc_2022": 39828.0,
+   "energy_growth_pct": 74.0
+  },
+  {
+   "country_name": "Russia",
+   "gdp_pc_2000": 1772.0,
+   "gdp_pc_2022": 15626.0,
+   "gdp_growth_pct": 782.0,
+   "kwh_pc_2000": 47156.0,
+   "kwh_pc_2022": 57838.0,
+   "energy_growth_pct": 23.0
+  },
+  {
+   "country_name": "Ghana",
+   "gdp_pc_2000": 254.0,
+   "gdp_pc_2022": 2230.0,
+   "gdp_growth_pct": 779.0,
+   "kwh_pc_2000": 1457.0,
+   "kwh_pc_2022": 3062.0,
+   "energy_growth_pct": 110.0
+  },
+  {
+   "country_name": "Georgia",
+   "gdp_pc_2000": 750.0,
+   "gdp_pc_2022": 6572.0,
+   "gdp_growth_pct": 776.0,
+   "kwh_pc_2000": 6620.0,
+   "kwh_pc_2022": 18081.0,
+   "energy_growth_pct": 173.0
+  },
+  {
+   "country_name": "Bulgaria",
+   "gdp_pc_2000": 1621.0,
+   "gdp_pc_2022": 14042.0,
+   "gdp_growth_pct": 766.0,
+   "kwh_pc_2000": 26965.0,
+   "kwh_pc_2022": 33087.0,
+   "energy_growth_pct": 23.0
+  },
+  {
+   "country_name": "Turkmenistan",
+   "gdp_pc_2000": 634.0,
+   "gdp_pc_2022": 5198.0,
+   "gdp_growth_pct": 720.0,
+   "kwh_pc_2000": 26013.0,
+   "kwh_pc_2022": 63097.0,
+   "energy_growth_pct": 143.0
+  },
+  {
+   "country_name": "Ethiopia",
+   "gdp_pc_2000": 122.0,
+   "gdp_pc_2022": 982.0,
+   "gdp_growth_pct": 703.0,
+   "kwh_pc_2000": 238.0,
+   "kwh_pc_2022": 651.0,
+   "energy_growth_pct": 174.0
+  },
+  {
+   "country_name": "Cambodia",
+   "gdp_pc_2000": 296.0,
+   "gdp_pc_2022": 2325.0,
+   "gdp_growth_pct": 684.0,
+   "kwh_pc_2000": 712.0,
+   "kwh_pc_2022": 3667.0,
+   "energy_growth_pct": 415.0
+  }
+ ],
+ "Q4b_growth_summary": [
+  {
+   "pattern": "both grew",
+   "countries": 125
+  },
+  {
+   "pattern": "only GDP grew",
+   "countries": 58
+  },
+  {
+   "pattern": "neither grew",
+   "countries": 8
+  }
+ ],
+ "Q5_renewables_by_income_quartile": [
+  {
+   "gdp_quartile": 1,
+   "countries": 20,
+   "min_gdp_pc": 1541.0,
+   "max_gdp_pc": 6910.0,
+   "avg_renewables_pct": 6.5,
+   "median_renewables_pct": 3.8
+  },
+  {
+   "gdp_quartile": 2,
+   "countries": 20,
+   "min_gdp_pc": 7354.0,
+   "max_gdp_pc": 20737.0,
+   "avg_renewables_pct": 8.6,
+   "median_renewables_pct": 6.4
+  },
+  {
+   "gdp_quartile": 3,
+   "countries": 19,
+   "min_gdp_pc": 20897.0,
+   "max_gdp_pc": 49142.0,
+   "avg_renewables_pct": 9.1,
+   "median_renewables_pct": 7.1
+  },
+  {
+   "gdp_quartile": 4,
+   "countries": 19,
+   "min_gdp_pc": 50352.0,
+   "max_gdp_pc": 123720.0,
+   "avg_renewables_pct": 17.7,
+   "median_renewables_pct": 10.7
+  }
+ ]
+}

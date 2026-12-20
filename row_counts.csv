@@ -1,0 +1,20 @@
+stage,rows
+Source file  - OWID energy (CSV),19494
+Source file  - World Bank GDP (JSON records),12236
+Bronze       - OWID raw copy,19494
+Bronze       - World Bank raw copy,12236
+Silver clean - OWID (Parquet),19494
+Silver clean - World Bank (Parquet),12236
+Quality gate - OWID valid,17480
+Quality gate - OWID quarantined,2014
+Quality gate - World Bank valid,9476
+Quality gate - World Bank quarantined,2760
+Silver joined fact-ready table,17480
+   of which rows with GDP (= inner-join size),8597
+Gold - gold_country_year,17480
+Gold - gold_decade_summary,33
+Gold - gold_country_latest,218
+PostgreSQL - dim_country,220
+PostgreSQL - dim_year,326
+PostgreSQL - fact_energy_gdp,17480
+PostgreSQL - quarantine_records,4774

@@ -1,0 +1,62 @@
+{
+  "cutoff_year": 2022,
+  "steps": [
+    {
+      "step": "1. load only year <= 2022",
+      "watermark_before": null,
+      "watermark_after": 2022,
+      "source_rows": 16914,
+      "new_rows": 16914,
+      "changed_rows": 0,
+      "skipped_unchanged": 0,
+      "rows_inserted": 16914,
+      "rows_updated": 0,
+      "fact_rows_after": 16914,
+      "duplicate_keys": 0
+    },
+    {
+      "step": "2. load full file (new years arrive)",
+      "watermark_before": 2022,
+      "watermark_after": 2025,
+      "source_rows": 17480,
+      "new_rows": 566,
+      "changed_rows": 0,
+      "skipped_unchanged": 16914,
+      "rows_inserted": 566,
+      "rows_updated": 0,
+      "fact_rows_after": 17480,
+      "duplicate_keys": 0
+    },
+    {
+      "step": "3. run again, nothing new",
+      "watermark_before": 2025,
+      "watermark_after": 2025,
+      "source_rows": 17480,
+      "new_rows": 0,
+      "changed_rows": 0,
+      "skipped_unchanged": 17480,
+      "rows_inserted": 0,
+      "rows_updated": 0,
+      "fact_rows_after": 17480,
+      "duplicate_keys": 0
+    },
+    {
+      "step": "4. SIMULATED revision of 3 Egypt rows",
+      "watermark_before": 2025,
+      "watermark_after": 2025,
+      "source_rows": 17480,
+      "new_rows": 0,
+      "changed_rows": 3,
+      "skipped_unchanged": 17477,
+      "rows_inserted": 0,
+      "rows_updated": 3,
+      "fact_rows_after": 17480,
+      "duplicate_keys": 0
+    }
+  ],
+  "expected_new_rows": 566,
+  "reference_full_load_rows": 17480,
+  "incremental_passed": true,
+  "change_detection_passed": true,
+  "note_revision": "step 4 is SIMULATED: +1.0 TWh on 3 Egypt rows in a temporary copy of the source (never in the main warehouse)"
+}
